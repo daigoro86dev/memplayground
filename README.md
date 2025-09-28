@@ -167,3 +167,9 @@ behind the scenes.
 -   **Optimize** performance by tailoring allocation strategies.\
 -   **Experiment** with containers and allocators to see trade-offs in
     action.
+
+    ---
+
+## 📜 License
+
+[MIT](./LICENSE) © 2025 Bruno Maio
